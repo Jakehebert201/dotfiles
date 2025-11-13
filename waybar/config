@@ -1,0 +1,51 @@
+{
+  "layer": "top",
+  "position": "top",
+  "modules-left": ["sway/workspaces", "sway/window"],
+  "modules-right": ["battery", "pulseaudio", "backlight","network", "clock", "tray"],
+
+  "tray": { "icon-size": 16, "spacing": 8 },
+  "battery": {
+    "format": "{icon} {capacity}%",
+    "format-charging": " {capacity}%",
+    "format-icons": ["", "", "", "", ""],
+    "states": { "warning": 30, "critical": 15 }
+  },
+
+  "pulseaudio": {
+    "format": "{icon} {volume}%",
+    "format-muted": " {volume}%",
+    "format-icons": {
+      "headphone": "",
+      "hands-free": "",
+      "headset": "",
+      "phone": "",
+      "portable": "",
+      "car": "",
+      "default": ["", "", ""]
+    },
+    "on-click": "pavucontrol"
+  },
+
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "{icon} {percent}%",
+    "format-icons": ["", "", "", "", "", "", "", "", ""]
+  },
+  "network": {
+  "interval": 5,
+  "format-wifi": "{icon} ↓{bandwidthDownBytes} ↑{bandwidthUpBytes}",
+  "format-ethernet": " ↓{bandwidthDownBytes} ↑{bandwidthUpBytes}",
+  "format-disconnected": "󰤭",
+  "format-icons": ["󰤯","󰤟","󰤢","󰤥","󰤨"],
+  "on-click": "nm-connection-editor"
+},
+  "clock": {
+    "format": " {:%H:%M}",
+    "format-alt": " {:%Y-%m-%d}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+
+  "sway/workspaces": { "disable-scroll": false, "all-outputs": true, "format": "{name}" },
+  "sway/window": { "format": "{}", "max-length": 80 }
+}

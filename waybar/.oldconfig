@@ -1,0 +1,24 @@
+{
+  "layer": "top",
+  "position": "top",
+  "modules-left": ["sway/workspaces", "sway/window"],
+  "modules-right": ["battery","pulseaudio", "backlight", "clock"],
+	
+"pulseaudio": {
+    "format": "{volume}% ",
+    "format-muted": "",
+    "on-click": "pavucontrol"
+   },
+
+
+  "sway/workspaces": {
+    "disable-scroll": false,
+    "all-outputs": true,
+    "format": "{name}"
+  },
+  "sway/window": {
+    "format": "{}",
+    "max-length": 80
+  }
+}
+

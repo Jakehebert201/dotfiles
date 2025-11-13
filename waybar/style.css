@@ -1,0 +1,30 @@
+*{
+	font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free", "Font Awesome 6 Brands", "Noto Color Emoji", sans-serif;
+  	font-size: 12pt;
+    color: #ffffff;
+}
+window#waybar {
+	background-color: rgba(17,17,17,0.85); /* 0 = fully transparent, 1 = opaque */
+	border: none;
+	margin: 0;
+	padding: 0;
+  }
+  
+  /* Optional: soften edges and add a hairline border */
+  #waybar {
+	border-radius: 8px;
+	border: 1px solid rgba(255,255,255,0.06);
+  }
+/* vertical bars between tray icons */
+/* visualize the tray area briefly to confirm styling applies */
+#tray { background-color: rgba(255,0,0,0.10); }
+
+/* vertical bars between tray icons */
+#tray > .item {
+	padding: 0 6px;
+	border-right: 1px solid rgba(255,255,255,0.25);
+  }
+  
+#tray > .item:last-child {
+	border-right: none;
+  }
